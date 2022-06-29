@@ -1,5 +1,5 @@
 # Vestas V27 Renewal
-Renewal of Vestas V27 - 225kW Windmill
+Renewal of Vestas V27 - 225kW Windmill - Step by Step Manual
 
 ***
 ![Vestas V27-225](https://github.com/sorga/Vestas-V27-Renewal/blob/main/wiki-img/VestasV27-200px.jpeg)
