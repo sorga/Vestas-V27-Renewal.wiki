@@ -1,6 +1,10 @@
 # Vestas V27 Renewal
 Renewal of Vestas V27 - 225kW Windmill
+
+***
 ![Vestas V27-225](https://github.com/sorga/Vestas-V27-Renewal/blob/main/wiki-img/VestasV27-200px.jpeg)
+***
+
 Этапы реконструкции ветрогенератора Vestas V27 для работы в режиме Offgrid
 - Дефектовка,  модернизация, покраска
 - Фундамент, Монтаж основных металоконструкций, башни, лопастей.
